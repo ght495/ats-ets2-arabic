@@ -5,6 +5,17 @@
 - **American Truck Simulator (ATS)** — 12,200 مفتاح نصي معرّب (29 ملفاً) + 26 رسالة بريد.
 - **Euro Truck Simulator 2 (ETS2)** — 11,615 مفتاحاً نصياً معرّباً (18 ملفاً في `en_gb` و `en_us`) + 26 رسالة بريد.
 
+
+## لقطات من اللعبة | Screenshots
+
+![القائمة الرئيسية](docs/screenshots/ats-main-menu.jpg)
+
+![سوق البضائع](docs/screenshots/ats-cargo-market.jpg)
+
+![إعدادات الرسوميات](docs/screenshots/ats-graphics-settings.jpg)
+
+![شاحنات الشركة](docs/screenshots/ats-company-trucks.jpg)
+
 ---
 
 ## هيكل الحزمة | Package Structure
