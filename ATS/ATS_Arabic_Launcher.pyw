@@ -1,8 +1,10 @@
+import json
 import os
+import re
 import shutil
 import subprocess
 import tkinter as tk
-from tkinter import messagebox
+from tkinter import filedialog, messagebox
 import winreg
 
 SKIP_FILES = {
@@ -29,7 +31,52 @@ def find_mod_dir():
             return cand
     return docs
 
+
+CONFIG_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "launcher_config.json")
+
+def load_saved_exe():
+    try:
+        with open(CONFIG_PATH, encoding="utf-8") as f:
+            path = json.load(f).get("game_exe", "")
+        if path and os.path.isfile(path):
+            return path
+    except Exception:
+        pass
+    return None
+
+def save_exe(path):
+    try:
+        with open(CONFIG_PATH, "w", encoding="utf-8") as f:
+            json.dump({"game_exe": path}, f, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+
+def steam_library_exes():
+    found = []
+    try:
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Software\Valve\Steam") as k:
+            steam_dir, _ = winreg.QueryValueEx(k, "SteamPath")
+        steam_dir = steam_dir.replace("/", "\\")
+        roots = [steam_dir]
+        vdf = os.path.join(steam_dir, "steamapps", "libraryfolders.vdf")
+        if os.path.isfile(vdf):
+            text = open(vdf, encoding="utf-8", errors="ignore").read()
+            roots += [m.replace("\\\\", "\\") for m in re.findall(r'"path"\s+"([^"]+)"', text)]
+        for root in roots:
+            cand = os.path.join(root, "steamapps", "common", "American Truck Simulator", "bin", "win_x64", "amtrucks.exe")
+            if os.path.isfile(cand):
+                found.append(cand)
+    except Exception:
+        pass
+    return found
+
 def find_ats_exe():
+    saved = load_saved_exe()
+    if saved:
+        return saved
+    libs = steam_library_exes()
+    if libs:
+        return libs[0]
     try:
         with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Software\Valve\Steam") as k:
             steam_dir, _ = winreg.QueryValueEx(k, "SteamPath")
@@ -158,9 +205,18 @@ class ATSArabicLauncher(tk.Tk):
             var.set(False)
 
     def launch_game(self):
-        if not self.ats_exe:
-            messagebox.showerror("خطأ", "لم يتم العثور على amtrucks.exe تلقائياً.")
-            return
+        if not self.ats_exe or not os.path.isfile(self.ats_exe):
+            picked = filedialog.askopenfilename(
+                title="اختر ملف تشغيل اللعبة amtrucks.exe",
+                filetypes=[("amtrucks.exe", "amtrucks.exe"), ("ملفات تنفيذية", "*.exe")],
+            )
+            if not picked:
+                return
+            if os.path.basename(picked).lower() != "amtrucks.exe":
+                messagebox.showerror("خطأ", "الملف المختار ليس amtrucks.exe. اختر ملف تشغيل اللعبة الصحيح.")
+                return
+            self.ats_exe = picked
+            save_exe(picked)
         os.makedirs(self.disabled_dir, exist_ok=True)
         for name, var in self.vars.items():
             want = var.get()
