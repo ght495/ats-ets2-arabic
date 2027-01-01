@@ -1,62 +1,78 @@
-# حزمة التعريب والدبلجة الصوتية العربية الكاملة لـ ATS و ETS2 (الإصدار v1.2.0)
-# Complete Professional Arabic Localization & Voice Navigation for ATS & ETS2 (v1.2.0)
-
-حزمة شاملة وموحّدة تضم **التعريب الاحترافي السياقي الكامل** (غير الحرفي)، **الخط العربي المتكامل مع تقسيم الأسطر التلقائي RTL**، **الدبلجة الصوتية العربية الفصحى للملاح GPS (صوت رجل وصوت امرأة)**، و**أدوات التشغيل الذكية لاختيار المودات** لكل من:
-- **American Truck Simulator (ATS)** — 12,200 مفتاح نصي معرّب (29 ملفاً) + 26 رسالة بريد.
-- **Euro Truck Simulator 2 (ETS2)** — 11,615 مفتاحاً نصياً معرّباً (18 ملفاً في `en_gb` و `en_us`) + 26 رسالة بريد.
-
+# التعريب الاحترافي الكامل + التوجيه الصوتي العربي لـ ETS2 و ATS (v1.3.0)
+# Full Professional Arabic Localization + Arabic MSA Voice Navigation for ETS2 & ATS (v1.3.0)
 
 ## لقطات من اللعبة | Screenshots
 
-![القائمة الرئيسية](docs/screenshots/ats-main-menu.jpg)
+### ETS2
+![ETS2 القائمة الرئيسية](docs/screenshots/ets2-main-menu.jpg)
 
-![سوق البضائع](docs/screenshots/ats-cargo-market.jpg)
+![ETS2 العمل السريع](docs/screenshots/ets2-quick-jobs.jpg)
 
-![إعدادات الرسوميات](docs/screenshots/ats-graphics-settings.jpg)
+![ETS2 إعدادات الرسوميات](docs/screenshots/ets2-graphics-settings.jpg)
 
-![شاحنات الشركة](docs/screenshots/ats-company-trucks.jpg)
+![ETS2 القيادة](docs/screenshots/ets2-driving.jpg)
 
----
+### ATS
+![ATS القائمة الرئيسية](docs/screenshots/ats-main-menu.jpg)
 
-## هيكل الحزمة | Package Structure
+![ATS سوق البضائع](docs/screenshots/ats-cargo-market.jpg)
 
-```text
-ATS_ETS2_Arabic_Locked_Release_v1.2.0/
-├── README.md                                        # هذا الدليل الشامل
-├── CHANGELOG.md                                     # سجل التعديلات والتحسينات السياقية
-├── ATS/
-│   │   ├── ATS_Arabic_Full_v1.2.0.scs               # المود الكامل (تعريب + خط + دبلجة صوتية)
-│   │   └── ATS_Arabic_Voice_Nav_Only_v1.0.0.scs     # مود الدبلجة الصوتية فقط (رجل + امرأة)
-│   │   ├── ATS_Arabic_Launcher.bat                  # مشغّل رسومي لاختيار المودات وتشغيل -force_mods
-│   │   └── ATS_Arabic_Launcher.pyw
-├── ETS2/
-│   │   ├── ETS2_Arabic_Full_v1.2.0.scs              # المود الكامل (تعريب en_gb+en_us + خط + دبلجة صوتية)
-│   │   └── ETS2_Arabic_Voice_Nav_Only_v1.0.0.scs    # مود الدبلجة الصوتية فقط (رجل + امرأة)
-│   │   ├── ETS2_Arabic_Launcher.bat                 # مشغّل رسومي لاختيار المودات وتشغيل -force_mods
-│   │   └── ETS2_Arabic_Launcher.pyw
-```
+![ATS إعدادات الرسوميات](docs/screenshots/ats-graphics-settings.jpg)
+
+![ATS شاحنات الشركة](docs/screenshots/ats-company-trucks.jpg)
 
 ---
 
-## طريقة التثبيت والتشغيل | Installation & Usage
+## المميزات الرئيسية / Key Features
 
-### أولاً: لـ Euro Truck Simulator 2 (ETS2)
-1. انسخ ملف `ETS2/ETS2_Arabic_Full_v1.2.0.scs` إلى:
-   `Documents\Euro Truck Simulator 2\mod\`
-2. انسخ ملفَي `ETS2/ETS2_Arabic_Launcher.bat` و`ETS2_Arabic_Launcher.pyw` داخل مجلد المودات، ثم شغّل `ETS2_Arabic_Launcher.bat`.
-3. حدّد مود التعريب وأي مودات أخرى تريد تشغيلها (سيتم عزل المودات غير المحددة مؤقتاً في `mod_disabled` دون حذفها)، ثم اضغط **تشغيل اللعبة**.
-4. داخل اللعبة:
-   - اجعل لغة الواجهة **English (UK)** أو **English (US)**.
-   - من **إعدادات الصوت ← التوجيه الصوتي (Voice Navigation)** اختر الصوت العربي (**رجل** أو **امرأة**).
+- **تعريب احترافي غير حرفي 100%** لمصطلحات الشاحنات، القوائم، الوظائف، الشحنات، الإعدادات، الأكاديمية، ألبوم الصور، شاشات التحميل، الإكسسوارات، الطلاءات، الأعلام، والرسائل البريدية:
+  - **ETS2 (1.62.3.3s)**: **12,992 مفتاحاً** + **26 رسالة بريدية** (يدعم `en_gb` و `en_us`).
+  - **ATS (1.62.3.2s)**: **12,200 مفتاحاً** + **26 رسالة بريدية** (`en_us`).
+- **خط عربي SDF عالي الدقة** مع تشكيل تلقائي للحروف وعكس RTL والتفاف ذكي للأسطر (`<br>`) بدون مربعات أو تداخل.
+- **توجيه صوتي عربي فصيح (FMOD 2.03)** بصوتين (ذكر: حامد / أنثى: زارية — 38 حدثاً ملاحياً لكل صوت).
+- **إضافة `ar_override.dll` الشاملة** (SCS Telemetry Plugin) تعمل تلقائياً على **ETS2 و ATS** معاً وتتحمل التحديثات الفرعية بدون تعديل ملفات اللعبة الأصلية.
+- **ملفات `.scs` مقفلة** (Central Directory Lock) لحماية التعريب من التفكيك والتعديل غير المصرح به مع عملها بكفاءة تامة داخل محرك Prism3D.
 
-### ثانياً: لـ American Truck Simulator (ATS)
-1. انسخ ملف `ATS/ATS_Arabic_Full_v1.2.0.scs` إلى:
-   `Documents\American Truck Simulator\mod\`
-2. شغّل `ATS/ATS_Arabic_Launcher.bat`، حدّد المودات المطلوبة، واضغط **تشغيل اللعبة**.
-3. داخل اللعبة اجعل اللغة **English** واختر الصوت العربي للملاح من إعدادات الصوت.
+---
 
-### ملاحظة تقنية: لماذا نستخدم المشغّل (`-force_mods`)؟
-يقوم محرك Prism3D بتحميل ملف الخط (`font/normal.font`) مرة واحدة فقط عند بدء تشغيل اللعبة قبل تحميل مودات الملف الشخصي، لذلك يلزم خيار `-force_mods` ليظهر الخط العربي. يقوم المشغّل المرفق بحل مشكلة تشغيل جميع المودات عبر السماح لك باختيار المودات الفعالة فقط وعزل الباقي مؤقتاً بشكل آمن.
+## طريقة التثبيت / Installation Guide
 
-> **تريد الدبلجة الصوتية فقط بدون تعريب النصوص؟**
-> ضع ملف `*_Voice_Nav_Only_v1.0.0.scs` في مجلد `mod` وفعّله من مدير المودات العادي داخل اللعبة (لا يحتاج `-force_mods`).
+### 1) التثبيت الكامل (تعريب القوائم + التوجيه الصوتي)
+
+#### للعبة Euro Truck Simulator 2 (ETS2):
+1. انسخ ملف `ETS2/ETS2_Arabic_Full_v1.3.0.scs` إلى:
+   ```text
+   Documents\Euro Truck Simulator 2\mod\
+   ```
+2. انسخ ملف `Plugin_Required_For_Text/ar_override.dll` إلى مجلد إضافات اللعبة (أنشئ مجلد `plugins` إن لم يكن موجوداً):
+   ```text
+   <Steam>\steamapps\common\Euro Truck Simulator 2\bin\win_x64\plugins\ar_override.dll
+   ```
+3. تأكد أن لغة اللعبة هي **English (US)** أو **English (UK)**.
+4. شغّل اللعبة عبر `ETS2/ETS2_Arabic_Launcher.bat` (أو بخيار التشغيل `-force_mods` حتى يتم تحميل الخط العربي SDF قبل قائمة الملفات الشخصية).
+   - عند أول تشغيل، إن ظهرت رسالة تفعيل إضافة SDK اضغط **موافق (OK)**.
+5. لتفعيل التوجيه الصوتي العربي: اذهب إلى **الإعدادات ← الصوت ← التوجيه الصوتي** واختر **العربية (ذكر)** أو **العربية (أنثى)**.
+
+#### للعبة American Truck Simulator (ATS):
+1. انسخ ملف `ATS/ATS_Arabic_Full_v1.3.0.scs` إلى:
+   ```text
+   Documents\American Truck Simulator\mod\
+   ```
+2. انسخ ملف `Plugin_Required_For_Text/ar_override.dll` إلى:
+   ```text
+   <Steam>\steamapps\common\American Truck Simulator\bin\win_x64\plugins\ar_override.dll
+   ```
+3. تأكد أن لغة اللعبة هي **English (US)** وشغّل اللعبة بخيار `-force_mods`.
+
+---
+
+### 2) التوجيه الصوتي العربي فقط (بدون تعريب القوائم)
+- انسخ `ETS2_Arabic_Voice_Nav_Only_v1.0.0.scs` أو `ATS_Arabic_Voice_Nav_Only_v1.0.0.scs` إلى مجلد `mod\` وفعّله من **Mod Manager** مباشرة.
+- **لا يحتاج** إلى `ar_override.dll` و **لا يحتاج** إلى `-force_mods`.
+
+---
+
+## ملاحظة تقنية هامة حول `-force_mods` و `ar_override.dll`
+- محرك Prism3D في تحديثات 1.62 يضع ملف `locale.scs` داخل `core pool` ويمنع `local_module` من استبدال المفاتيح الإنجليزية الأصلية.
+- إضافة `ar_override.dll` (15 KB فقط) تقوم بتعطيل هذا القيد في الذاكرة مؤقتاً أثناء التشغيل وتعيده لوضعه الأصلي عند إغلاق اللعبة، دون أي تعديل على ملفات اللعبة الأصلية.
+- خيار `-force_mods` ضروري ليحمّل المحرك الخط العربي SDF (`font/normal.font`) من اللحظة الأولى لتشغيل اللعبة.
