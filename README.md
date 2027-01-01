@@ -62,7 +62,7 @@
    ```text
    <Steam>\steamapps\common\American Truck Simulator\bin\win_x64\plugins\ar_override.dll
    ```
-3. تأكد أن لغة اللعبة هي **English (US)** وشغّل اللعبة بخيار `-force_mods`.
+3. تأكد أن لغة اللعبة هي **English (US)**، وشغّل اللعبة عبر `ATS/ATS_Arabic_Launcher.bat` (أو بخيار التشغيل `-force_mods`).
 
 ---
 
