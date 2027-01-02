@@ -1,25 +1,34 @@
-# التعريب الاحترافي الكامل + التوجيه الصوتي العربي لـ ETS2 و ATS (v1.3.0)
-# Full Professional Arabic Localization + Arabic MSA Voice Navigation for ETS2 & ATS (v1.3.0)
+# التعريب الاحترافي الكامل + التوجيه الصوتي العربي لـ ETS2 و ATS (v1.3.2)
+# Full Professional Arabic Localization + Arabic MSA Voice Navigation for ETS2 & ATS (v1.3.2)
 
 ## لقطات من اللعبة | Screenshots
 
 ### ETS2
 ![ETS2 القائمة الرئيسية](docs/screenshots/ets2-main-menu.jpg)
 
-![ETS2 العمل السريع](docs/screenshots/ets2-quick-jobs.jpg)
+![ETS2 العمل السريع](docs/screenshots/ets2-my-trucks.jpg)
 
-![ETS2 إعدادات الرسوميات](docs/screenshots/ets2-graphics-settings.jpg)
+![ETS2 إعدادات الرسوميات](docs/screenshots/ets2-cargo-market.jpg)
 
-![ETS2 القيادة](docs/screenshots/ets2-driving.jpg)
+![ETS2 القيادة](docs/screenshots/ets2-map.jpg)
 
 ### ATS
 ![ATS القائمة الرئيسية](docs/screenshots/ats-main-menu.jpg)
 
 ![ATS سوق البضائع](docs/screenshots/ats-cargo-market.jpg)
 
-![ATS إعدادات الرسوميات](docs/screenshots/ats-graphics-settings.jpg)
+![ATS إعدادات الرسوميات](docs/screenshots/ats-map.jpg)
 
-![ATS شاحنات الشركة](docs/screenshots/ats-company-trucks.jpg)
+![ATS شاحنات الشركة](docs/screenshots/ats-my-trucks.jpg)
+
+---
+
+## ما الجديد في v1.3.2
+
+- إصلاح النصوص المعكوسة في شاشة «شاحناتي» والتبويبات وعناوين الجداول
+- صياغات أوضح للوقت والربح والحمولة ونقطة الانطلاق والوجهة
+- مراجعة شاملة لكل النصوص في اللعبتين
+- تعريب ملفات التشغيل (نافذة ورسائل المشغّل بالعربي)
 
 ---
 
@@ -41,14 +50,14 @@
 
 | الملف | اللعبة | المحتوى | الحجم |
 |---|---|---|---|
-| `ETS2_Arabic_Full_v1.3.0.zip` | ETS2 الأوروبية | تعريب كامل + توجيه صوتي + مشغّل + ملف الإضافة | 8.1 MB |
-| `ATS_Arabic_Full_v1.3.0.zip` | ATS الأمريكية | تعريب كامل + توجيه صوتي + مشغّل + ملف الإضافة | 8.1 MB |
+| `ETS2_Arabic_Full_v1.3.2.zip` | ETS2 الأوروبية | تعريب كامل + توجيه صوتي + مشغّل + ملف الإضافة | 8.1 MB |
+| `ATS_Arabic_Full_v1.3.2.zip` | ATS الأمريكية | تعريب كامل + توجيه صوتي + مشغّل + ملف الإضافة | 8.1 MB |
 | `ETS2_Arabic_Voice_Nav_Only_v1.0.0.zip` | ETS2 الأوروبية | توجيه صوتي عربي فقط | 1.4 MB |
 | `ATS_Arabic_Voice_Nav_Only_v1.0.0.zip` | ATS الأمريكية | توجيه صوتي عربي فقط | 1.4 MB |
 
 ---
 
-# دليل تثبيت وتشغيل التعريب — ETS2 (v1.3.0)
+# دليل تثبيت وتشغيل التعريب — ETS2 (v1.3.2)
 
 تعريب عربي كامل للقوائم والوظائف والشحنات والإعدادات والرسائل البريدية (12,992 مفتاحاً + 26 رسالة بريدية)،
 مع خط عربي واضح وتوجيه صوتي عربي بصوتين (ذكر/أنثى).
@@ -62,7 +71,7 @@
 ## التثبيت الكامل (تعريب القوائم + التوجيه الصوتي) — 4 خطوات
 
 ### الخطوة 1: انسخ ملف التعريب
-انسخ ملف `ETS2_Arabic_Full_v1.3.0.scs` إلى مجلد المودات:
+انسخ ملف `ETS2_Arabic_Full_v1.3.2.scs` إلى مجلد المودات:
 ```text
 Documents\Euro Truck Simulator 2\mod\
 ```
@@ -118,7 +127,7 @@ Documents\Euro Truck Simulator 2\mod\
 
 ---
 
-# دليل تثبيت وتشغيل التعريب — ATS (v1.3.0)
+# دليل تثبيت وتشغيل التعريب — ATS (v1.3.2)
 
 تعريب عربي كامل للقوائم والوظائف والشحنات والإعدادات والرسائل البريدية (12,200 مفتاحاً + 26 رسالة بريدية)،
 مع خط عربي واضح وتوجيه صوتي عربي بصوتين (ذكر/أنثى).
@@ -132,7 +141,7 @@ Documents\Euro Truck Simulator 2\mod\
 ## التثبيت الكامل (تعريب القوائم + التوجيه الصوتي) — 4 خطوات
 
 ### الخطوة 1: انسخ ملف التعريب
-انسخ ملف `ATS_Arabic_Full_v1.3.0.scs` إلى مجلد المودات:
+انسخ ملف `ATS_Arabic_Full_v1.3.2.scs` إلى مجلد المودات:
 ```text
 Documents\American Truck Simulator\mod\
 ```
